@@ -5,6 +5,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
 import auraLogo from "@/aura_logo.svg";
+import { AuraClearableInput } from "@/components/aura/aura-clearable-input";
 import { navGroups } from "@/content/docs";
 
 type DocsShellProps = {
@@ -72,10 +73,12 @@ export function DocsShell({
             <span className="doc-kicker">{sectionLabel}</span>
             <p>{description}</p>
           </div>
-          <div className="doc-search" aria-label="Search placeholder">
-            Search Aura
-            <kbd>K</kbd>
-          </div>
+          <AuraClearableInput
+            className="doc-search"
+            label="Search Aura documentation"
+            placeholder="Search Aura"
+            shortcut={["⌘", "K"]}
+          />
         </header>
 
         <article className="doc-content">{children}</article>

@@ -49,6 +49,13 @@ export const navGroups: NavGroup[] = [
     items: [
       { label: "Button", href: "/components/button", status: "Next" },
       { label: "Switch", href: "/components/switch", status: "New" },
+      {
+        label: "Clearable Input",
+        href: "/components/clearable-input",
+        status: "New",
+      },
+      { label: "Popup", href: "/components/popup", status: "New" },
+      { label: "Toast", href: "/components/toast", status: "New" },
     ],
   },
 ];
